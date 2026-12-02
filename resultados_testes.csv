@@ -1,0 +1,11 @@
+condicao,fluxo,amostras,latencia_media_ms,latencia_max_ms,jitter_ms,cumprimento_deadline_pct
+Condicao_1_Sem_Carga,arritmia,7,0.857,1.0,0.167,100.0
+Condicao_1_Sem_Carga,ecg,7,1.429,2.0,0.833,100.0
+Condicao_1_Sem_Carga,imu,186,0.43,1.0,0.53,100.0
+Condicao_1_Sem_Carga,outro,1,1081.0,1081.0,0.0,100.0
+Condicao_1_Sem_Carga,queda,9,0.778,1.0,0.375,100.0
+Condicao_2_Com_Carga,arritmia,7,1.286,2.0,1.167,100.0
+Condicao_2_Com_Carga,ecg,7,1.143,2.0,1.333,100.0
+Condicao_2_Com_Carga,imu,194,0.603,3.0,0.544,100.0
+Condicao_2_Com_Carga,outro,1002,7.494,3994.0,4.286,100.0
+Condicao_2_Com_Carga,queda,8,1.125,2.0,0.143,100.0
