@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "chart.js": "^4.6.1",
+    "mqtt": "^5.16.1",
+    "react-chartjs-2": "^5.3.1"
+  }
+}
