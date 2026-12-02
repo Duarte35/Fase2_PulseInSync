@@ -26,7 +26,7 @@ lwt_payload = json.dumps({
 })
 client.will_set(f"pulseinsync/{ATLETA_ID}/estado", payload=lwt_payload, qos=1, retain=True)
 
-client.connect(BROKER, PORT, 30)
+client.connect(BROKER, PORT, 60)
 client.loop_start()
 
 def publicar_estado(estado_str, motivo=None):
